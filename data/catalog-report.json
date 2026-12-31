@@ -1,0 +1,31 @@
+{
+  "builtAt": "2026-12-30T21:38:39.157Z",
+  "source": "Deezer public API",
+  "tracks": 1120,
+  "artists": 457,
+  "albums": 764,
+  "covers": 1120,
+  "rapTracks": 697,
+  "rapShare": 0.622,
+  "metadataOnly": 0,
+  "playableAfterResolve": 1120,
+  "genres": {
+    "pop": 65,
+    "electro": 33,
+    "indie": 21,
+    "rap-us": 318,
+    "rock": 50,
+    "jazz": 26,
+    "classique": 31,
+    "chill": 6,
+    "rap-fr": 379,
+    "house": 27,
+    "techno": 18,
+    "rnb": 24,
+    "reggaeton": 29,
+    "afrobeat": 23,
+    "dancehall": 10,
+    "lofi": 14,
+    "chanson": 46
+  }
+}
