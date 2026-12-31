@@ -1,0 +1,34 @@
+{
+  "version": "cc61aa918f4b",
+  "tracks": {
+    "file": "catalog-tracks.cc61aa918f4b.json",
+    "version": "cc61aa918f4b",
+    "bytes": 661807
+  },
+  "search": {
+    "file": "catalog-search.a5958ea40779.json",
+    "version": "a5958ea40779",
+    "bytes": 407489
+  },
+  "home": {
+    "file": "catalog-home.9bfacb59f810.json",
+    "version": "9bfacb59f810",
+    "bytes": 41042
+  },
+  "artists": {
+    "file": "catalog-artists.6e288ae388a7.json",
+    "version": "6e288ae388a7",
+    "bytes": 96257
+  },
+  "albums": {
+    "file": "catalog-albums.d1d2fb42b07e.json",
+    "version": "d1d2fb42b07e",
+    "bytes": 214337
+  },
+  "counts": {
+    "tracks": 1120,
+    "artists": 457,
+    "albums": 768,
+    "homeTracks": 70
+  }
+}
